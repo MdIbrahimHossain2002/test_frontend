@@ -14,6 +14,8 @@ const Footer = () => {
           </p>
         </div>
 
+        
+
         {/* Middle - Links */}
         <div className="flex space-x-6 text-sm">
           <a href="#" className="hover:text-gray-300 transition-colors">
