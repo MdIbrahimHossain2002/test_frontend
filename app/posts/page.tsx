@@ -1,7 +1,7 @@
 "use client";
 
 import { useFetch } from "@/hooks/useFetch";
-import PostCard from "@/public/components/PostCard";
+import PostCard from "@/public/components/Posts/PostCard";
 
 interface Post {
   id: number;
