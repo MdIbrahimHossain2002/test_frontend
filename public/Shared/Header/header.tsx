@@ -8,13 +8,13 @@ const Header = () => {
 
   const navLinks = [
     { label: "Home", href: "/" },
-    { label: "Dashboard", href: "/" },
+    { label: "Profile", href: "/profile" },
     { label: "Posts", href: "/posts" },
     { label: "Users", href: "/users" },
   ];
 
   return (
-    <header className="bg-gradient-to-r from-[#4c839e] to-[#272c27] text-white shadow-md sticky top-0 z-50">
+    <header className="bg-[#6b9fb9] text-white shadow-md sticky top-0 z-50">
       <div className="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
         {/* Brand */}
         <h1 className="text-xl md:text-2xl font-bold">My Dashboard</h1>
