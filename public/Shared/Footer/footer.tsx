@@ -4,7 +4,7 @@ import React from "react";
 
 const Footer = () => {
   return (
-    <footer className="bg-[#393a39] text-white py-8 ">
+    <footer className="bg-gradient-to-r from-[#4c839e] to-[#272c27] text-white py-8 ">
       <div className="max-w-6xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-6">
         {/* Left side - Brand */}
         <div className="text-center md:text-left">
@@ -14,21 +14,18 @@ const Footer = () => {
           </p>
         </div>
 
-
+        
 
         {/* Middle - Links */}
         <div className="flex space-x-6 text-sm">
-          <a href="/" className="hover:text-gray-300 transition-colors">
+          <a href="#" className="hover:text-gray-300 transition-colors">
             Home
           </a>
-          <a href="/profile" className="hover:text-gray-300 transition-colors">
-            Profile
+          <a href="#" className="hover:text-gray-300 transition-colors">
+            About
           </a>
-          <a href="/posts" className="hover:text-gray-300 transition-colors">
-            Posts
-          </a>
-          <a href="/users" className="hover:text-gray-300 transition-colors">
-            Users
+          <a href="#" className="hover:text-gray-300 transition-colors">
+            Contact
           </a>
         </div>
 
